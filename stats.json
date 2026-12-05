@@ -74,20 +74,20 @@
   "player_2_fn": {
     "wins": 534,
     "kills": 24330,
-    "matches": 14268,
+    "matches": 14269,
     "kd": 1.77,
     "solo_wins": 50,
     "duo_wins": 167,
     "squad_wins": 179,
     "battle_pass_level": 72,
-    "br_rank": "Unranked",
-    "reload_rank": "Unranked"
+    "br_rank": "BRONZE I (0%)",
+    "reload_rank": "BRONZE III (71%)"
   },
   "player_3_fn": {
     "wins": 327,
-    "kills": 14136,
-    "matches": 5650,
-    "kd": 2.66,
+    "kills": 14137,
+    "matches": 5651,
+    "kd": 2.65,
     "solo_wins": 12,
     "duo_wins": 67,
     "squad_wins": 50,
