@@ -68,13 +68,13 @@
     "duo_wins": 20,
     "squad_wins": 29,
     "battle_pass_level": 73,
-    "br_rank": "BRONZE I (0%)",
-    "reload_rank": "BRONZE I (0%)"
+    "br_rank": "Unranked",
+    "reload_rank": "Unranked"
   },
   "player_2_fn": {
     "wins": 533,
-    "kills": 24307,
-    "matches": 14260,
+    "kills": 24310,
+    "matches": 14261,
     "kd": 1.77,
     "solo_wins": 50,
     "duo_wins": 167,
