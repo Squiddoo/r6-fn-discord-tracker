@@ -68,30 +68,30 @@
     "duo_wins": 20,
     "squad_wins": 29,
     "battle_pass_level": 73,
-    "br_rank": "Unranked",
-    "reload_rank": "Unranked"
+    "br_rank": "BRONZE I (0%)",
+    "reload_rank": "BRONZE I (0%)"
   },
   "player_2_fn": {
-    "wins": 533,
-    "kills": 24310,
-    "matches": 14261,
+    "wins": 534,
+    "kills": 24311,
+    "matches": 14262,
     "kd": 1.77,
     "solo_wins": 50,
     "duo_wins": 167,
-    "squad_wins": 178,
-    "battle_pass_level": 63,
+    "squad_wins": 179,
+    "battle_pass_level": 72,
     "br_rank": "BRONZE I (0%)",
     "reload_rank": "BRONZE III (71%)"
   },
   "player_3_fn": {
-    "wins": 326,
-    "kills": 14110,
-    "matches": 5641,
-    "kd": 2.65,
+    "wins": 327,
+    "kills": 14115,
+    "matches": 5642,
+    "kd": 2.66,
     "solo_wins": 12,
     "duo_wins": 67,
-    "squad_wins": 49,
-    "battle_pass_level": 153,
+    "squad_wins": 50,
+    "battle_pass_level": 155,
     "br_rank": "BRONZE I (0%)",
     "reload_rank": "SILVER II (0%)"
   }
