@@ -73,8 +73,8 @@
   },
   "player_2_fn": {
     "wins": 534,
-    "kills": 24316,
-    "matches": 14263,
+    "kills": 24318,
+    "matches": 14264,
     "kd": 1.77,
     "solo_wins": 50,
     "duo_wins": 167,
@@ -86,7 +86,7 @@
   "player_3_fn": {
     "wins": 327,
     "kills": 14124,
-    "matches": 5644,
+    "matches": 5645,
     "kd": 2.66,
     "solo_wins": 12,
     "duo_wins": 67,
